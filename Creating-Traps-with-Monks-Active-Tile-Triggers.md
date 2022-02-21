@@ -75,7 +75,7 @@ new Sequence()
 
 ![chrome_0z9Oy52LLM](https://user-images.githubusercontent.com/20683739/154918366-bbce98cc-100e-4b40-9415-e847cb51c984.gif)
 
-##Creating Ranged Traps with Sequencer for Animations (Soon)
+## Creating Ranged Traps with Sequencer for Animations (Soon)
 
 The following animations are by [JB2A - Jules & Ben's Animated Assets](https://foundryvtt.com/packages/JB2A_DnD5e) (patreon version available))
 
