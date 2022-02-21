@@ -36,9 +36,9 @@ Test and Done
 
 [Monks Token Sidebar](https://foundryvtt.com/packages/monks-tokenbar)
 
-[Sequencer]
+[Sequencer](https://foundryvtt.com/packages/sequencer)
 
-[Tagger]
+[Tagger](https://foundryvtt.com/packages/tagger)
 
 Create or Reuse the same Trap Actor
 
