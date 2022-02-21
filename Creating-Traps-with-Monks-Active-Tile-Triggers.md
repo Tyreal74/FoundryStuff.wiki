@@ -56,6 +56,7 @@ Add an additional action for running a macro that triggers the animation
 
 ![image](https://user-images.githubusercontent.com/20683739/154916884-d8290bd3-1f75-48e4-b3a8-5868b1330941.png)
 
+Here is the macro I am using
 ```
 const [spike] = await Tagger.getByTag('spike-trap'); // this gets the tile tagged as spike-trap in order to use as a location
 new Sequence()
