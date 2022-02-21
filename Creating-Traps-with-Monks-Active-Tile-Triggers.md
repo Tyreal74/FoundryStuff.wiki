@@ -67,7 +67,7 @@ new Sequence()
   .play();
 ```
 
-(The spike trap animation is from [Jinkers Art Pack] (https://foundryvtt.com/packages/jaamod))
+(The spike trap animation is from [Jinkers Art Pack](https://foundryvtt.com/packages/jaamod))
 
 
 
