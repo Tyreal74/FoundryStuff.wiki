@@ -124,7 +124,5 @@ new Sequence()
     .play();
 ```
 
-![chrome_4LMJ7nU8uG](https://user-images.githubusercontent.com/20683739/154954721-d0c7c519-a0fe-4b03-9a51-0ac65c3f54f8.gif)
-
 ![chrome_sCFxAFNioG](https://user-images.githubusercontent.com/20683739/154956581-fbc2c359-241f-4dbc-a275-4ea74fdb1ff6.gif)
 
