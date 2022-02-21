@@ -109,7 +109,8 @@ Create a separate tile for the new location the trap fires from and give it a se
 
 Modify the macro to have a new Sequencer effect block.
 
-```const [lightning] = await Tagger.getByTag('lightning');
+```
+const [lightning] = await Tagger.getByTag('lightning');
 const [lightning1] = await Tagger.getByTag('lightning-1');
 
 new Sequence()
