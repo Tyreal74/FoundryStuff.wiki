@@ -79,3 +79,25 @@ new Sequence()
 
 The following animations are by [JB2A - Jules & Ben's Animated Assets](https://foundryvtt.com/packages/JB2A_DnD5e) (patreon version available))
 
+Create a new Tile for the source of the attack
+
+![image](https://user-images.githubusercontent.com/20683739/154954262-abe279c4-aeb2-445a-a0be-5bab2b1b5898.png)
+
+Create the tagged macro for the location and the ranged attack
+
+```const [lightning] = await Tagger.getByTag('lightning');
+
+new Sequence()
+    .effect()
+        .atLocation(lightning)
+        .stretchTo(canvas.tokens.controlled[0])
+        .file("jb2a.chain_lightning.primary.red")
+    .play();```
+
+Create your Tile Trigger Zone (or single tile) with the triggers as per the previous sections for your needs. ensure you select the macro correctly to your ranged attack
+
+![image](https://user-images.githubusercontent.com/20683739/154954454-b3ea5a0c-62df-4278-8185-2804cd712cf9.png)
+
+Press save and done.
+
+![chrome_4LMJ7nU8uG](https://user-images.githubusercontent.com/20683739/154954721-d0c7c519-a0fe-4b03-9a51-0ac65c3f54f8.gif)
