@@ -40,6 +40,10 @@ Test and Done
 
 [Tagger](https://foundryvtt.com/packages/tagger)
 
+Credits:
+
+[Wasp](https://github.com/fantasycalendar) - for whom these animations wouldnt be possible without Tagger and Sequencer and for the examples he did using MidiQOL and Traps on the Sequencer Wiki.
+
 Create or Reuse the same Trap Actor
 
 ![image](https://user-images.githubusercontent.com/20683739/154913164-b5e71a9a-772d-49d7-819e-6322cb8c5183.png)
