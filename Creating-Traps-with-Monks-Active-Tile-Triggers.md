@@ -92,7 +92,8 @@ new Sequence()
         .atLocation(lightning)
         .stretchTo(canvas.tokens.controlled[0])
         .file("jb2a.chain_lightning.primary.red")
-    .play();```
+    .play();
+```
 
 Create your Tile Trigger Zone (or single tile) with the triggers as per the previous sections for your needs. ensure you select the macro correctly to your ranged attack
 
