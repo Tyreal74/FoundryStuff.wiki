@@ -1,8 +1,10 @@
-Prerequisites
+# Creating a Basic Spike Trap
 
-Monks Active Token Tiles
+**Prerequisites**
 
-Monks Token Sidebar
+[Monks Active Tile Triggers](https://foundryvtt.com/packages/monks-active-tiles)
+
+[Monks Token Sidebar](https://foundryvtt.com/packages/monks-tokenbar)
 
 Create Trap Actor
 
