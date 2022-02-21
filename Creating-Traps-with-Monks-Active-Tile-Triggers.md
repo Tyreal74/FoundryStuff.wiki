@@ -69,5 +69,7 @@ new Sequence()
 
 (The spike trap animation is from [Jinkers Art Pack](https://foundryvtt.com/packages/jaamod))
 
+![chrome_0z9Oy52LLM](https://user-images.githubusercontent.com/20683739/154918366-bbce98cc-100e-4b40-9415-e847cb51c984.gif)
+
 
 
