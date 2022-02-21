@@ -1,4 +1,4 @@
-# Creating a Basic Spike Trap
+## Creating a Basic Spike Trap
 
 **Prerequisites**
 
@@ -27,5 +27,46 @@ Add an attack by selecting the trap actor and the attack
 ![image](https://user-images.githubusercontent.com/20683739/154914479-5ce35b03-eb5c-410e-96dc-c1d28980b7bb.png)
 
 Test and Done
+
+## Creating a Basic Spike Trap with Sequencer for Animations
+
+**Prerequisites**
+
+[Monks Active Tile Triggers](https://foundryvtt.com/packages/monks-active-tiles)
+
+[Monks Token Sidebar](https://foundryvtt.com/packages/monks-tokenbar)
+
+[Sequencer]
+
+[Tagger]
+
+Create or Reuse the same Trap Actor
+
+![image](https://user-images.githubusercontent.com/20683739/154913164-b5e71a9a-772d-49d7-819e-6322cb8c5183.png)
+
+Create a Tile for the Animation and tag it using Tagger
+
+![image](https://user-images.githubusercontent.com/20683739/154916418-e4c9b1d6-2724-4347-85fa-dbc6e2064967.png)
+
+Create the steps as per the basic trap for requesting the rolls
+
+![image](https://user-images.githubusercontent.com/20683739/154914255-e2920274-40df-4c9b-8341-f72817df6295.png)
+
+Add an additional action for running a macro that triggers the animation
+
+![image](https://user-images.githubusercontent.com/20683739/154916884-d8290bd3-1f75-48e4-b3a8-5868b1330941.png)
+
+`
+const [spike] = await Tagger.getByTag('spike-trap'); // this gets the tile tagged as spike-trap in order to use as a location
+
+new Sequence()
+  .effect()
+    .atLocation(spike)
+    .file("modules/jaamod/AnimatedArt/Traps/SpikesTrapD.webm")
+    .scaleToObject()
+  .play();`
+
+(The spike trap animation is from [Jinkers Art Pack] (https://foundryvtt.com/packages/jaamod))
+
 
 
