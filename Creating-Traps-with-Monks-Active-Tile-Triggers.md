@@ -101,4 +101,30 @@ Create your Tile Trigger Zone (or single tile) with the triggers as per the prev
 
 Press save and done.
 
+### But what about more ranged zones?
+
+Create a separate tile for the new location the trap fires from and give it a second tag
+
+![image](https://user-images.githubusercontent.com/20683739/154956402-a730f06d-2209-4948-b56f-03e610cd9c11.png)
+
+Modify the macro to have a new Sequencer effect block.
+
+```const [lightning] = await Tagger.getByTag('lightning');
+const [lightning1] = await Tagger.getByTag('lightning-1');
+
+new Sequence()
+    .effect()
+        .atLocation(lightning)
+        .stretchTo(canvas.tokens.controlled[0])
+        .file("jb2a.chain_lightning.primary.red")
+ .effect()
+        .atLocation(lightning1)
+        .stretchTo(canvas.tokens.controlled[0])
+        .file("jb2a.chain_lightning.primary.red")
+    .play();
+```
+
 ![chrome_4LMJ7nU8uG](https://user-images.githubusercontent.com/20683739/154954721-d0c7c519-a0fe-4b03-9a51-0ac65c3f54f8.gif)
+
+![chrome_sCFxAFNioG](https://user-images.githubusercontent.com/20683739/154956581-fbc2c359-241f-4dbc-a275-4ea74fdb1ff6.gif)
+
