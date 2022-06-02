@@ -85,7 +85,9 @@ Create a new Tile for the source of the attack
 
 Create the tagged macro for the location and the ranged attack
 
-```const [lightning] = await Tagger.getByTag('lightning');
+```
+
+const [lightning] = await Tagger.getByTag('lightning');
 
 new Sequence()
     .effect()
