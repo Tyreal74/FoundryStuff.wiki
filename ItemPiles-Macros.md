@@ -1,19 +1,19 @@
 Convert to Loot
 
-`const converttoken = canvas.tokens.controlled[0];
-await ItemPiles.API.turnTokensIntoItemPiles(converttoken);`
+`const converttoken = canvas.tokens.controlled[0];`
+`await ItemPiles.API.turnTokensIntoItemPiles(converttoken);`
 
 Roll on Loot Table
 
-`if (!canvas.tokens.controlled.length) return;
-for (const selected_token of canvas.tokens.controlled) {
-  await game.itempiles.API.rollItemTable("CommonLoot", {
-    timesToRoll: "1d4",
-    targetActor: selected_token.actor,
-    removeExistingActorItems: true
-  });
-}
-await game.itempiles.API.turnTokensIntoItemPiles(canvas.tokens.controlled);`
+`if (!canvas.tokens.controlled.length) return;`
+`for (const selected_token of canvas.tokens.controlled) {`
+  `await game.itempiles.API.rollItemTable("CommonLoot", {`
+    `timesToRoll: "1d4",`
+    `targetActor: selected_token.actor,`
+    `removeExistingActorItems: true`
+  `});`
+`}`
+`await game.itempiles.API.turnTokensIntoItemPiles(canvas.tokens.controlled);`
 
 Roll Coins
 
