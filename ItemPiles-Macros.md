@@ -1,12 +1,12 @@
 Convert to Loot
 
-`const converttoken = canvas.tokens.controlled[0];
-await ItemPiles.API.turnTokensIntoItemPiles(converttoken);`
+const converttoken = canvas.tokens.controlled[0];
+await ItemPiles.API.turnTokensIntoItemPiles(converttoken);
 
 
 Roll on Loot Table
 
-`
+
 if (!canvas.tokens.controlled.length) return;
 for (const selected_token of canvas.tokens.controlled) {
   await game.itempiles.API.rollItemTable("CommonLoot", {
@@ -16,11 +16,11 @@ for (const selected_token of canvas.tokens.controlled) {
   });
 }
 await game.itempiles.API.turnTokensIntoItemPiles(canvas.tokens.controlled);
-`
+
 
 Roll Coins
 
-`async function addCurrency($html) {
+async function addCurrency($html) {
     const currencies = {
         platinum: {
             content: $html.find('[name="platinum"]')[0].value,
@@ -162,5 +162,3 @@ const dialog = new Dialog({
 });
 
 dialog.render(true);
-
-`
